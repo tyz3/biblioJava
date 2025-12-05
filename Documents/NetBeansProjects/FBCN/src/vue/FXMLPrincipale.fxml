@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="354.0" prefWidth="442.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controleur.FXMLPrincipaleController">
+   <children>
+      <ComboBox fx:id="cmbCourse" layoutX="115.0" layoutY="50.0" prefWidth="150.0" />
+      <TableView fx:id="tvClassement" layoutX="54.0" layoutY="100.0" prefHeight="200.0" prefWidth="326.0">
+        <columns>
+          <TableColumn prefWidth="50.0" text="Place" />
+          <TableColumn prefWidth="100.0" text="Nom" />
+            <TableColumn prefWidth="100.0" text="Prénom" />
+            <TableColumn minWidth="75.0" prefWidth="75.0" text="Temps" />
+        </columns>
+      </TableView>
+      <Label layoutX="54.0" layoutY="54.0" text="Course :" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controleur.FenFXML_Coordo_Controleur">
+   <children>
+      <Label id="Specialite" layoutX="69.0" layoutY="46.0" prefHeight="17.0" prefWidth="118.0" text="Spécialité" />
+      <ComboBox id="cmb_specialite" fx:id="cmb_specialite" layoutX="128.0" layoutY="42.0" onAction="#handleChoixSpecialite" prefWidth="150.0" promptText="Choisir la spécialité" />
+      <TableView id="tvEtudiants" fx:id="tvEtudiants" layoutX="140.0" layoutY="107.0" onMouseClicked="#handleChangeItemTvEtudiant" prefHeight="200.0" prefWidth="302.0">
+        <columns>
+          <TableColumn id="colonneNom" fx:id="colonneNom" minWidth="20.0" prefWidth="100.0" text="Nom" />
+          <TableColumn id="colonnePrénom" fx:id="colonnePrenom" minWidth="20.0" prefWidth="100.0" text="Prénom" />
+            <TableColumn id="colonneRegime" fx:id="colonneRegime" prefWidth="100.0" text="Régime" />
+        </columns>
+      </TableView>
+      <Button id="btnSupprimer" fx:id="btnSupprimer" layoutX="140.0" layoutY="323.0" mnemonicParsing="false" onAction="#handleSupprimerEtudiant" prefHeight="25.0" prefWidth="89.0" text="Supprimer" />
+      <Button id="btnInserer" fx:id="btnInserer" layoutX="353.0" layoutY="323.0" mnemonicParsing="false" onAction="#handleInserer" prefHeight="25.0" prefWidth="89.0" text="Insérer" />
+   </children>
+</AnchorPane>
