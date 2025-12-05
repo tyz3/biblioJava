@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/8" fx:controller="vue.AccueilFXMLController">
+   <children>
+      <Button fx:id="btnInscription" layoutX="393.0" layoutY="162.0" mnemonicParsing="false" prefHeight="42.0" prefWidth="102.0" text="S'inscrire" textFill="#7c7979" />
+      <PasswordField fx:id="txtMdp" layoutX="372.0" layoutY="35.0" />
+      <PasswordField fx:id="txtConfMdp" layoutX="371.0" layoutY="103.0" />
+      <TextField layoutX="22.0" layoutY="103.0" prefHeight="25.0" prefWidth="167.0" />
+      <TextField fx:id="txtNom" layoutX="20.0" layoutY="35.0" prefHeight="25.0" prefWidth="102.0" />
+      <TextField fx:id="txtPrenom" layoutX="143.0" layoutY="35.0" prefHeight="25.0" prefWidth="115.0" />
+      <Label layoutX="20.0" layoutY="14.0" text="Nom :" />
+      <Label layoutX="142.0" layoutY="14.0" text="Prénom :" />
+      <Label layoutX="24.0" layoutY="80.0" text="Numéro de téléphone :" />
+      <Label layoutX="23.0" layoutY="139.0" text="Adresse mail :" />
+      <TextField fx:id="txtMel" layoutX="23.0" layoutY="162.0" />
+      <Label layoutX="372.0" layoutY="14.0" text="Mot de passe :" />
+      <Label layoutX="372.0" layoutY="80.0" text="Confirmer le mot de passe :" />
+   </children>
+</AnchorPane>
